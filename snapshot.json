@@ -1,4 +1,398 @@
 {
+  "allocations": [
+    {
+      "reason": "Unallocated budget stays in simulated cash. The model does not estimate its yield.",
+      "status": "Paper cash",
+      "ticker": "CASH",
+      "weight_pct": 100.0
+    },
+    {
+      "reason": "The model gave this equity zero weight. See its research entry for the checks that did not pass.",
+      "status": "Not allocated",
+      "ticker": "LEU",
+      "weight_pct": 0.0
+    }
+  ],
+  "companies": [
+    {
+      "evidence": [
+        "Primary statement found"
+      ],
+      "name": "Centrus Energy",
+      "reasons": [
+        "A public civil-nuclear industry milestone prompted further research. The model did not verify market and valuation inputs or establish an outperformance estimate."
+      ],
+      "status": "Watchlist",
+      "themes": [
+        "Advanced civil nuclear energy",
+        "Legacy equity screen"
+      ],
+      "ticker": "LEU"
+    },
+    {
+      "evidence": [
+        "Primary statement found"
+      ],
+      "name": "Coherent",
+      "reasons": [
+        "Named in NVIDIA\u2019s silicon-photonics ecosystem."
+      ],
+      "status": "Tracked",
+      "themes": [
+        "Optical AI interconnects"
+      ],
+      "ticker": "COHR"
+    },
+    {
+      "evidence": [
+        "Primary statement found"
+      ],
+      "name": "Fabrinet",
+      "reasons": [
+        "Named in NVIDIA\u2019s silicon-photonics ecosystem."
+      ],
+      "status": "Tracked",
+      "themes": [
+        "Optical AI interconnects"
+      ],
+      "ticker": "FN"
+    },
+    {
+      "evidence": [
+        "Primary statement found"
+      ],
+      "name": "IBM",
+      "reasons": [
+        "Develops quantum computing hardware and software."
+      ],
+      "status": "Tracked",
+      "themes": [
+        "Quantum computing"
+      ],
+      "ticker": "IBM"
+    },
+    {
+      "evidence": [
+        "Primary statement found"
+      ],
+      "name": "IonQ",
+      "reasons": [
+        "Develops trapped-ion quantum computers."
+      ],
+      "status": "Tracked",
+      "themes": [
+        "Quantum computing"
+      ],
+      "ticker": "IONQ"
+    },
+    {
+      "evidence": [
+        "Primary statement found"
+      ],
+      "name": "Kairos Power",
+      "reasons": [
+        "Develops technology for civilian power generation."
+      ],
+      "status": "Tracked",
+      "themes": [
+        "Advanced civil nuclear energy"
+      ],
+      "ticker": null
+    },
+    {
+      "evidence": [
+        "Primary statement found"
+      ],
+      "name": "Lumentum",
+      "reasons": [
+        "Named in NVIDIA\u2019s silicon-photonics ecosystem."
+      ],
+      "status": "Tracked",
+      "themes": [
+        "Optical AI interconnects"
+      ],
+      "ticker": "LITE"
+    },
+    {
+      "evidence": [
+        "Statement not verified"
+      ],
+      "name": "Intellia Therapeutics",
+      "reasons": [
+        "Included in the biotechnology research screen."
+      ],
+      "status": "Tracked",
+      "themes": [
+        "Biotechnology"
+      ],
+      "ticker": "NTLA"
+    },
+    {
+      "evidence": [
+        "Primary statement found"
+      ],
+      "name": "Novonesis",
+      "reasons": [
+        "Included in the industrial biotechnology research screen."
+      ],
+      "status": "Tracked",
+      "themes": [
+        "Industrial biotechnology"
+      ],
+      "ticker": null
+    },
+    {
+      "evidence": [
+        "Primary statement found"
+      ],
+      "name": "Oxford PV",
+      "reasons": [
+        "Develops perovskite-silicon tandem solar modules."
+      ],
+      "status": "Tracked",
+      "themes": [
+        "Perovskite tandem solar"
+      ],
+      "ticker": null
+    },
+    {
+      "evidence": [
+        "Source unavailable"
+      ],
+      "name": "QuantumScape",
+      "reasons": [
+        "Develops solid-state battery technology."
+      ],
+      "status": "Tracked",
+      "themes": [
+        "Next-generation batteries"
+      ],
+      "ticker": "QS"
+    },
+    {
+      "evidence": [
+        "Primary statement found"
+      ],
+      "name": "Teradyne",
+      "reasons": [
+        "Operates collaborative and mobile robotics platforms."
+      ],
+      "status": "Tracked",
+      "themes": [
+        "Workplace robotics"
+      ],
+      "ticker": "TER"
+    },
+    {
+      "evidence": [
+        "Primary statement found"
+      ],
+      "name": "TSMC",
+      "reasons": [
+        "Named in NVIDIA\u2019s silicon-photonics ecosystem."
+      ],
+      "status": "Tracked",
+      "themes": [
+        "Optical AI interconnects"
+      ],
+      "ticker": "TSM"
+    },
+    {
+      "evidence": [],
+      "name": null,
+      "reasons": [
+        "Included in the model\u2019s research universe.",
+        "No evidence-backed, economically material investment thesis passed review for this name."
+      ],
+      "status": "Not yet assessed",
+      "themes": [
+        "Legacy equity screen"
+      ],
+      "ticker": "BWXT"
+    },
+    {
+      "evidence": [],
+      "name": null,
+      "reasons": [
+        "Included in the model\u2019s research universe.",
+        "No evidence-backed, economically material investment thesis passed review for this name."
+      ],
+      "status": "Not yet assessed",
+      "themes": [
+        "Legacy equity screen"
+      ],
+      "ticker": "CCJ"
+    },
+    {
+      "evidence": [],
+      "name": null,
+      "reasons": [
+        "Included in the model\u2019s research universe.",
+        "No evidence-backed, economically material investment thesis passed review for this name."
+      ],
+      "status": "Not yet assessed",
+      "themes": [
+        "Legacy equity screen"
+      ],
+      "ticker": "CEG"
+    },
+    {
+      "evidence": [],
+      "name": null,
+      "reasons": [
+        "Included in the model\u2019s research universe.",
+        "No evidence-backed, economically material investment thesis passed review for this name."
+      ],
+      "status": "Not yet assessed",
+      "themes": [
+        "Legacy equity screen"
+      ],
+      "ticker": "CW"
+    },
+    {
+      "evidence": [],
+      "name": null,
+      "reasons": [
+        "Included in the model\u2019s research universe.",
+        "No evidence-backed, economically material investment thesis passed review for this name."
+      ],
+      "status": "Not yet assessed",
+      "themes": [
+        "Legacy equity screen"
+      ],
+      "ticker": "D"
+    },
+    {
+      "evidence": [],
+      "name": null,
+      "reasons": [
+        "Included in the model\u2019s research universe.",
+        "No evidence-backed, economically material investment thesis passed review for this name."
+      ],
+      "status": "Not yet assessed",
+      "themes": [
+        "Legacy equity screen"
+      ],
+      "ticker": "DUK"
+    },
+    {
+      "evidence": [],
+      "name": null,
+      "reasons": [
+        "Included in the model\u2019s research universe.",
+        "No evidence-backed, economically material investment thesis passed review for this name."
+      ],
+      "status": "Not yet assessed",
+      "themes": [
+        "Legacy equity screen"
+      ],
+      "ticker": "ETN"
+    },
+    {
+      "evidence": [],
+      "name": null,
+      "reasons": [
+        "Included in the model\u2019s research universe.",
+        "No evidence-backed, economically material investment thesis passed review for this name."
+      ],
+      "status": "Not yet assessed",
+      "themes": [
+        "Legacy equity screen"
+      ],
+      "ticker": "FLR"
+    },
+    {
+      "evidence": [],
+      "name": null,
+      "reasons": [
+        "Included in the model\u2019s research universe.",
+        "No evidence-backed, economically material investment thesis passed review for this name."
+      ],
+      "status": "Not yet assessed",
+      "themes": [
+        "Legacy equity screen"
+      ],
+      "ticker": "GEV"
+    },
+    {
+      "evidence": [],
+      "name": null,
+      "reasons": [
+        "Included in the model\u2019s research universe.",
+        "No evidence-backed, economically material investment thesis passed review for this name."
+      ],
+      "status": "Not yet assessed",
+      "themes": [
+        "Legacy equity screen"
+      ],
+      "ticker": "OKLO"
+    },
+    {
+      "evidence": [],
+      "name": null,
+      "reasons": [
+        "Included in the model\u2019s research universe.",
+        "No evidence-backed, economically material investment thesis passed review for this name."
+      ],
+      "status": "Not yet assessed",
+      "themes": [
+        "Legacy equity screen"
+      ],
+      "ticker": "SMR"
+    },
+    {
+      "evidence": [],
+      "name": null,
+      "reasons": [
+        "Included in the model\u2019s research universe.",
+        "No evidence-backed, economically material investment thesis passed review for this name."
+      ],
+      "status": "Not yet assessed",
+      "themes": [
+        "Legacy equity screen"
+      ],
+      "ticker": "SO"
+    },
+    {
+      "evidence": [],
+      "name": null,
+      "reasons": [
+        "Included in the model\u2019s research universe.",
+        "No evidence-backed, economically material investment thesis passed review for this name."
+      ],
+      "status": "Not yet assessed",
+      "themes": [
+        "Legacy equity screen"
+      ],
+      "ticker": "UEC"
+    },
+    {
+      "evidence": [],
+      "name": null,
+      "reasons": [
+        "Included in the model\u2019s research universe.",
+        "No evidence-backed, economically material investment thesis passed review for this name."
+      ],
+      "status": "Not yet assessed",
+      "themes": [
+        "Legacy equity screen"
+      ],
+      "ticker": "UUUU"
+    },
+    {
+      "evidence": [],
+      "name": null,
+      "reasons": [
+        "Included in the model\u2019s research universe.",
+        "No evidence-backed, economically material investment thesis passed review for this name."
+      ],
+      "status": "Not yet assessed",
+      "themes": [
+        "Legacy equity screen"
+      ],
+      "ticker": "VST"
+    }
+  ],
   "coverage": "partial",
   "current": {
     "paper": [],
