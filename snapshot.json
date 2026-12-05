@@ -1,0 +1,227 @@
+{
+  "coverage": "partial",
+  "current": {
+    "paper": [],
+    "picks": [],
+    "watch": [
+      "LEU"
+    ]
+  },
+  "forecast_records": {
+    "commercial": 70,
+    "investment": 7,
+    "technical": 70
+  },
+  "history": [
+    {
+      "date": "2026-12-05",
+      "paper": [],
+      "picks": [],
+      "watch": [
+        "LEU"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "paper": [],
+      "picks": [],
+      "watch": [
+        "LEU"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "paper": [],
+      "picks": [],
+      "watch": [
+        "LEU"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "paper": [],
+      "picks": [],
+      "watch": [
+        "LEU"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "paper": [],
+      "picks": [],
+      "watch": [
+        "LEU"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "paper": [],
+      "picks": [],
+      "watch": [
+        "LEU"
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "paper": [],
+      "picks": [],
+      "watch": [
+        "LEU"
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "paper": [],
+      "picks": [],
+      "watch": [
+        "LEU"
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "paper": [],
+      "picks": [],
+      "watch": [
+        "LEU"
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "paper": [],
+      "picks": [],
+      "watch": [
+        "LEU"
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "paper": [],
+      "picks": [],
+      "watch": [
+        "LEU"
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "paper": [],
+      "picks": [],
+      "watch": [
+        "LEU"
+      ]
+    }
+  ],
+  "information_cutoff": "2026-12-05T12:34:07.819332+00:00",
+  "research_date": "2026-12-05",
+  "topics": [
+    {
+      "coverage": "available",
+      "label": "Optical AI interconnects",
+      "sources": [
+        {
+          "day": "2026-11-09",
+          "title": "Opportunities and Challenges for Co-packaged Optics",
+          "url": "https://doi.org/10.4071/001c.173845"
+        },
+        {
+          "day": "2026-11-09",
+          "title": "From Theory to Foundry: Scaling Co-Packaged Optics through Packaging & Test",
+          "url": "https://doi.org/10.4071/001c.173850"
+        },
+        {
+          "day": "2026-09-01",
+          "title": "Transparent Optical Adhesives for Co-Packaged Optics (CPO) in Silicon Photonics \u30b7\u30ea\u30b3\u30f3\u30d5\u30a9\u30c8\u30cb\u30af\u30b9Co-Packaged Optics (CPO)\u7528\u900f\u660e\u5149\u63a5\u7740\u5264",
+          "url": "https://doi.org/10.5104/jiep.29.376"
+        }
+      ]
+    },
+    {
+      "coverage": "available",
+      "label": "Workplace robotics",
+      "sources": [
+        {
+          "day": "2026-10-14",
+          "title": "Physics-informed Koopman model predictive control for robotic manipulation",
+          "url": "https://doi.org/10.1117/12.3131118"
+        },
+        {
+          "day": "2026-09-15",
+          "title": "Vision-Language-Action Model Optimization for Real-Time Robotic Manipulation",
+          "url": "https://doi.org/10.1007/978-3-032-38404-1_23"
+        },
+        {
+          "day": "2026-08-31",
+          "title": "World Models for Robotic Manipulation: A Survey",
+          "url": "https://doi.org/10.1002/smb2.70053"
+        }
+      ]
+    },
+    {
+      "coverage": "available",
+      "label": "Quantum computing",
+      "sources": [
+        {
+          "day": "2026-11-11",
+          "title": "The year of advantage\u2014and what comes next",
+          "url": "https://www.ibm.com/quantum/blog/qdc-2026"
+        },
+        {
+          "day": "2026-11-11",
+          "title": "Tracking progress on the path to IBM Quantum Starling",
+          "url": "https://www.ibm.com/quantum/blog/path-to-ibm-quantum-starling"
+        },
+        {
+          "day": "2026-11-06",
+          "title": "Quantum error correction and fault tolerance",
+          "url": "https://doi.org/10.1201/9781003536390-6"
+        }
+      ]
+    },
+    {
+      "coverage": "partial",
+      "label": "Next-generation batteries",
+      "sources": [
+        {
+          "day": "2026-07-07",
+          "title": "Synthesis and Characterization of Lithium Tantalum Oxychloride All-Solid-State Lithium-Ion Battery",
+          "url": "https://doi.org/10.1149/ma2026-013414mtgabs"
+        },
+        {
+          "day": "2026-06-24",
+          "title": "3DOM POM@MOF\u2010Enhanced Polymer Electrolytes Enabling Dendrite\u2010Suppressed, High\u2010Performance All\u2010Solid\u2010State Lithium\u2010Metal Battery",
+          "url": "https://doi.org/10.1002/smll.74267"
+        }
+      ]
+    },
+    {
+      "coverage": "available",
+      "label": "Perovskite tandem solar",
+      "sources": [
+        {
+          "day": "2026-11-19",
+          "title": "Beyond Current Matching: A Voltage-Matched Perovskite-Silicon Tandem Mini-module as an Alternative to Monolithic Tandems",
+          "url": "https://doi.org/10.1021/acsenergylett.6c02704"
+        },
+        {
+          "day": "2026-11-10",
+          "title": "Characterizing Fill Factor Limitations in Perovskite\u2010Silicon Tandem Solar Cells",
+          "url": "https://doi.org/10.1002/aenm.71802"
+        },
+        {
+          "day": "2026-07-22",
+          "title": "Transparent Conducting Oxides: A Lever for Efficiency and Stability in Perovskite\u2013Silicon Tandem Solar Cells",
+          "url": "https://doi.org/10.29363/nanoge.matsusfall.2026.350"
+        }
+      ]
+    },
+    {
+      "coverage": "partial",
+      "label": "Advanced civil nuclear energy",
+      "sources": []
+    }
+  ],
+  "version": 1,
+  "watchlist": [
+    "LEU"
+  ],
+  "with_estimates": 0
+}
