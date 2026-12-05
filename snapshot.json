@@ -1,18 +1,4 @@
 {
-  "allocations": [
-    {
-      "reason": "Unallocated budget stays in simulated cash. The model does not estimate its yield.",
-      "status": "Paper cash",
-      "ticker": "CASH",
-      "weight_pct": 100.0
-    },
-    {
-      "reason": "The model gave this equity zero weight. See its research entry for the checks that did not pass.",
-      "status": "Not allocated",
-      "ticker": "LEU",
-      "weight_pct": 0.0
-    }
-  ],
   "companies": [
     {
       "evidence": [
@@ -395,7 +381,7 @@
   ],
   "coverage": "partial",
   "current": {
-    "paper": [],
+    "pick_reasons": {},
     "picks": [],
     "watch": [
       "LEU"
@@ -409,7 +395,7 @@
   "history": [
     {
       "date": "2026-12-05",
-      "paper": [],
+      "pick_reasons": {},
       "picks": [],
       "research_candidates": [
         "COHR",
@@ -429,7 +415,7 @@
     },
     {
       "date": "2026-12-04",
-      "paper": [],
+      "pick_reasons": {},
       "picks": [],
       "research_candidates": [
         "COHR",
@@ -449,7 +435,7 @@
     },
     {
       "date": "2026-12-03",
-      "paper": [],
+      "pick_reasons": {},
       "picks": [],
       "research_candidates": [
         "COHR",
@@ -469,7 +455,7 @@
     },
     {
       "date": "2026-12-02",
-      "paper": [],
+      "pick_reasons": {},
       "picks": [],
       "research_candidates": [
         "COHR",
@@ -489,7 +475,7 @@
     },
     {
       "date": "2026-12-01",
-      "paper": [],
+      "pick_reasons": {},
       "picks": [],
       "research_candidates": [
         "COHR",
@@ -509,7 +495,7 @@
     },
     {
       "date": "2026-11-30",
-      "paper": [],
+      "pick_reasons": {},
       "picks": [],
       "research_candidates": [
         "COHR",
@@ -529,7 +515,7 @@
     },
     {
       "date": "2026-11-25",
-      "paper": [],
+      "pick_reasons": {},
       "picks": [],
       "research_candidates": [
         "COHR",
@@ -549,7 +535,7 @@
     },
     {
       "date": "2026-11-24",
-      "paper": [],
+      "pick_reasons": {},
       "picks": [],
       "research_candidates": [
         "COHR",
@@ -569,7 +555,7 @@
     },
     {
       "date": "2026-11-16",
-      "paper": [],
+      "pick_reasons": {},
       "picks": [],
       "research_candidates": [
         "COHR",
@@ -589,7 +575,7 @@
     },
     {
       "date": "2026-11-13",
-      "paper": [],
+      "pick_reasons": {},
       "picks": [],
       "research_candidates": [
         "COHR",
@@ -609,7 +595,7 @@
     },
     {
       "date": "2026-11-12",
-      "paper": [],
+      "pick_reasons": {},
       "picks": [],
       "research_candidates": [
         "COHR",
@@ -629,7 +615,7 @@
     },
     {
       "date": "2026-11-11",
-      "paper": [],
+      "pick_reasons": {},
       "picks": [],
       "research_candidates": [],
       "watch": [
